@@ -1,0 +1,6 @@
+interface:
+  display_name: "Crypto Asset Portfolio"
+  short_description: "Live crypto net-worth queries"
+  default_prompt: "Use $crypto-asset-portfolio to initialize my private JSON config and answer live portfolio questions."
+policy:
+  allow_implicit_invocation: true

@@ -1,0 +1,6 @@
+.DS_Store
+node_modules/
+.crypto-asset-portfolio/
+private-portfolio*.json
+crypto-asset-config*.json
+*.redacted.json

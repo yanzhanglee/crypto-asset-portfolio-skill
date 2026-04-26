@@ -1,0 +1,22 @@
+{
+  "name": "26-03-08-codex-test-project",
+  "version": "1.0.0",
+  "description": "这是一个本地可运行的原型工具，目前已经可以实际采集 Binance、Bitget、OKX 的资产快照，优先服务于余额统计准确性验证。",
+  "main": "app.js",
+  "directories": {
+    "lib": "lib"
+  },
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node server.js",
+    "portfolio": "node skills/crypto-asset-portfolio/scripts/portfolio-cli.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "ethers": "^6.16.0",
+    "playwright": "^1.58.2"
+  }
+}
